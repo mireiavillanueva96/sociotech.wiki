@@ -1,5 +1,3 @@
-`
-
 var txt = 0; // indice del texto-pregunta
 var r = null;  // la respuesta generada mediante los botones
 
@@ -158,4 +156,3 @@ void draw(){  //como redirecciona segun tu respuesta
 
 
 }
-`
